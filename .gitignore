@@ -1,0 +1,13 @@
+# ============================================
+# WHITELIST MODE: Everything is ignored by default.
+# Only explicitly allowed files can be committed.
+# ============================================
+
+# Ignore everything
+*
+
+# Allow these files only
+!.gitignore
+!README.md
+!posuke-auto-post/
+!posuke-auto-post/index.html
